@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Golden Plates | Catering & Events</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      color: #333;
+      background-color: #fffaf0;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(to right, #b8860b, #daa520);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header img {
+      width: 100px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      border: 2px solid white;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      margin-top: 0.5rem;
+    }
+
+    nav {
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem 0;
+      z-index: 100;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #b8860b;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #000;
+    }
+
+    .banner {
+      background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+    }
+
+    .banner h2 {
+      font-size: 2.5rem;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 1rem 2rem;
+      border-radius: 8px;
+    }
+
+    section {
+      padding: 4rem 10%;
+    }
+
+    .about, .services, .contact, .gallery {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-top: 2rem;
+      padding: 2rem;
+    }
+
+    h2 {
+      color: #b8860b;
+      margin-bottom: 1rem;
+    }
+
+    .services ul {
+      list-style: none;
+    }
+
+    .services li {
+      padding: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+    }
+
+    .contact-info {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    footer {
+      background: #b8860b;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="C:\Users\PC\Desktop\GOLDEN PLATES.png" alt="Golden Plates Logo">
+    <h1>Golden Plates</h1>
+    <p>Canteen Concessionaire • Catering Services • Event Planning & Management</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <div class="banner">
+      <h2>Elegant Food & Memorable Events</h2>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <h2>About Us</h2>
+      <p>Golden Plates is your trusted partner for canteen concessionaire, catering, and event management. We combine great taste, exceptional service, and elegant presentation to make every event truly special. With our experience and passion, we bring people together through food and celebration.</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="services">
+      <h2>Our Services</h2>
+      <ul>
+        <li>🍽️ Canteen Concessionaire Management</li>
+        <li>🎉 Full-Service Catering for All Occasions</li>
+        <li>💍 Wedding & Debut Packages</li>
+        <li>🏢 Corporate & School Events</li>
+        <li>🎤 Event Planning & Coordination</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1555243896-c709bfa0b564" alt="Catering setup">
+        <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2" alt="Buffet table">
+        <img src="https://images.unsplash.com/photo-1532635247-17e820acc59f" alt="Event setup">
+        <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088" alt="Elegant dining">
+        <img src="https://images.unsplash.com/photo-1533777324565-a040eb52fac1" alt="Food display">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Contact Us</h2>
+      <div class="contact-info">
+        <p>📞 <strong>0977-641-5717</strong></p>
+        <p>✉️ <strong>music_and_events@yahoo.com</strong></p>
+        <p>📍 Pampanga, Philippines</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Golden Plates — All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
